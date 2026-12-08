@@ -1,0 +1,12 @@
+{
+  "name": "Mis ventas",
+  "short_name": "Mis ventas",
+  "description": "Las ventas de tu negocio, solo para mirar.",
+  "lang": "es-UY",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ec",
+  "theme_color": "#1f6f66",
+  "icons": [{ "src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

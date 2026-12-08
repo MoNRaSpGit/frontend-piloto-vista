@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.vscode/*
+.idea
+.DS_Store
+
+# Interno: nada de documentacion ni llaves subidas
+CONTEXTO.md
+README.md
