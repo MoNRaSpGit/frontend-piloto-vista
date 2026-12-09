@@ -346,8 +346,14 @@ button:focus-visible {
   overflow: hidden;
 }
 
+/* Fiado: todo el cartel anaranjado, como en Movimientos (09/12/2026). */
 .move--credit {
-  border-left-color: var(--credit);
+  border-color: #f59e0b;
+  background: #fdebc4;
+}
+
+.move--credit .move__amount {
+  color: #8a4f06;
 }
 
 .move--cash {
